@@ -1,0 +1,69 @@
+name: Pre-Build Release Flow
+
+on:
+  push:
+    tags:
+      - 'v*-pre*'
+  workflow_dispatch:
+    inputs:
+      tag_name:
+        description: 'Pre-release tag name (e.g. v3.62.0-liquid-glass-pre1)'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  build-pre-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v6
+
+      - name: Setup JDK
+        uses: actions/setup-java@v5
+        with:
+          java-version: 21
+          distribution: temurin
+
+      - name: Setup Android SDK 37
+        uses: android-actions/setup-android@v3
+        with:
+          packages: 'platforms;android-37.0 build-tools;37.0.0'
+
+      - name: Prepare local Gradle properties
+        env:
+          TRAKT_CLIENT_ID: ${{ secrets.TRAKT_CLIENT_ID }}
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: |
+          {
+            echo "sdk.dir=${ANDROID_HOME}"
+            echo "traktClientId=\"${TRAKT_CLIENT_ID}\""
+            echo "tmdbApiKey=\"${TMDB_API_KEY}\""
+          } > local.properties
+          {
+            echo "keyAlias=github"
+            echo "keyPassword=github"
+            echo "storePassword=github"
+          } > app/keystore.properties
+
+      - name: Build debug pre-release APK
+        run: ./gradlew :app:assembleDebug
+
+      - name: Rename APK artifact
+        env:
+          TAG: ${{ inputs.tag_name || github.ref_name }}
+        run: |
+          cp app/build/outputs/apk/debug/app-debug.apk "my-joe-${TAG}-debug.apk"
+
+      - name: Publish GitHub Pre-Release
+        uses: softprops/action-gh-release@v2
+        env:
+          TAG: ${{ inputs.tag_name || github.ref_name }}
+        with:
+          tag_name: ${{ inputs.tag_name || github.ref_name }}
+          name: ${{ inputs.tag_name || github.ref_name }}
+          prerelease: true
+          files: my-joe-${{ inputs.tag_name || github.ref_name }}-debug.apk
+          body_path: app/src/main/assets/release_notes.txt
