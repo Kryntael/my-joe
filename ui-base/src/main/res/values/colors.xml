@@ -25,4 +25,26 @@
   <color name="colorNotificationLight">#4B6383</color>
 
   <color name="colorTwitterBlue">#1DA1F2</color>
+
+  <!-- Liquid Glass Tokens -->
+  <color name="liquidGlassFillTop">#8C292E3A</color>
+  <color name="liquidGlassFillCenter">#6E161920</color>
+  <color name="liquidGlassFillBottom">#851C2029</color>
+  <color name="liquidGlassBorderStart">#99FFFFFF</color>
+  <color name="liquidGlassBorderMid">#24FFFFFF</color>
+  <color name="liquidGlassBorderEnd">#59FFFFFF</color>
+  <color name="liquidGlassSheenTop">#33FFFFFF</color>
+  <color name="liquidGlassCaustic">#2EFFFFFF</color>
+  <color name="liquidGlassIndicatorFill">#36FFFFFF</color>
+  <color name="liquidGlassIndicatorStroke">#52FFFFFF</color>
+  <color name="liquidGlassSearchFill">#C21D2129</color>
+  <color name="liquidGlassSearchStroke">#4DFFFFFF</color>
+  <color name="liquidGlassSheetFill">#EA181B22</color>
+  <color name="liquidGlassSheetStroke">#45FFFFFF</color>
+  <color name="liquidGlassDialogFill">#EE1B1E26</color>
+  <color name="liquidGlassDialogStroke">#52FFFFFF</color>
+  <color name="liquidGlassInfoFill">#EBFFFFFF</color>
+  <color name="liquidGlassInfoStroke">#99FFFFFF</color>
+  <color name="liquidGlassErrorFill">#D9DC2626</color>
+  <color name="liquidGlassErrorStroke">#73FCA5A5</color>
 </resources>

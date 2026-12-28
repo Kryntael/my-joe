@@ -27,27 +27,27 @@
     <item name="colorErrorSnackbar">@color/colorError</item>
     <item name="textColorErrorSnackbar">@color/colorWhite</item>
 
-    <item name="colorBottomMenuBackground">@color/colorPrimary</item>
-    <item name="colorBottomMenuItem">#838383</item>
+    <item name="colorBottomMenuBackground">@color/liquidGlassFillBottom</item>
+    <item name="colorBottomMenuItem">#B3FFFFFF</item>
     <item name="colorBottomMenuItemChecked">@color/colorWhite</item>
-    <item name="colorBottomMenuSeparator">#464646</item>
-    <item name="colorBottomMenuIndicator">#E6323339</item>
+    <item name="colorBottomMenuSeparator">#59FFFFFF</item>
+    <item name="colorBottomMenuIndicator">@color/liquidGlassIndicatorFill</item>
 
-    <item name="colorSearchViewBackground">@color/colorPrimary</item>
-    <item name="colorSearchViewControl">@color/colorGrayLight</item>
+    <item name="colorSearchViewBackground">@color/liquidGlassSearchFill</item>
+    <item name="colorSearchViewControl">#D9FFFFFF</item>
 
-    <item name="colorSearchLocalViewBackground">@color/colorGrayDark</item>
-    <item name="colorSearchLocalViewControl">@color/colorGrayLight</item>
+    <item name="colorSearchLocalViewBackground">#B3232730</item>
+    <item name="colorSearchLocalViewControl">#CCFFFFFF</item>
 
     <item name="colorPlaceholderBackground">#222222</item>
     <item name="colorPlaceholderStroke">#6A6A6A</item>
     <item name="colorPlaceholderIcon">#6A6A6A</item>
 
     <item name="colorSeparator">@color/colorGrayDark</item>
-    <item name="colorChipButtonStroke">#66AAAAAA</item>
-    <item name="colorCardBackground">#282828</item>
+    <item name="colorChipButtonStroke">#52FFFFFF</item>
+    <item name="colorCardBackground">#CC22262E</item>
     <item name="colorBadgeBackground">@color/colorGrayDark</item>
-    <item name="colorSheetBackground">@color/colorPrimary</item>
+    <item name="colorSheetBackground">@color/liquidGlassSheetFill</item>
     <item name="colorWidgetStatusBackground">@color/colorBlackTranslucent</item>
   </style>
 
@@ -64,8 +64,8 @@
 
   <style name="CustomShapeAppearanceBottomSheetDialog" parent="">
     <item name="cornerFamily">rounded</item>
-    <item name="cornerSizeTopRight">16dp</item>
-    <item name="cornerSizeTopLeft">16dp</item>
+    <item name="cornerSizeTopRight">24dp</item>
+    <item name="cornerSizeTopLeft">24dp</item>
     <item name="cornerSizeBottomRight">0dp</item>
     <item name="cornerSizeBottomLeft">0dp</item>
   </style>
@@ -299,6 +299,8 @@
 
   <style name="ShowlyBottomBar.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
     <item name="android:color">?colorBottomMenuIndicator</item>
+    <item name="android:height">46dp</item>
+    <item name="android:width">84dp</item>
   </style>
 
   <style name="ShowlySwitch" parent="Widget.Material3.CompoundButton.Switch">
