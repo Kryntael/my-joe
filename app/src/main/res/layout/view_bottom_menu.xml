@@ -9,13 +9,6 @@
   tools:parentTag="android.widget.FrameLayout"
   >
 
-  <com.michaldrabik.ui_base.common.views.LiquidGlassBackdropView
-    android:id="@+id/bottomMenuGlassBackdrop"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:importantForAccessibility="no"
-    />
-
   <com.google.android.material.bottomnavigation.BottomNavigationView
     android:id="@+id/bottomNavigationView"
     style="@style/ShowlyBottomBar"
@@ -62,7 +55,6 @@
       android:layout_gravity="center"
       android:layout_marginTop="@dimen/spaceMedium"
       android:layout_marginBottom="@dimen/spaceMedium"
-      android:alpha="0.35"
       android:background="?attr/colorBottomMenuItem"
       />
 

@@ -56,9 +56,9 @@
       android:id="@+id/bottomMenuView"
       android:layout_width="match_parent"
       android:layout_height="@dimen/bottomNavigationHeight"
-      android:background="@android:color/transparent"
-      android:elevation="8dp"
-      app:elevation="8dp"
+      android:background="@drawable/bg_bottom_menu"
+      android:elevation="2dp"
+      app:elevation="2dp"
       />
 
   </LinearLayout>

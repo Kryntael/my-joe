@@ -166,7 +166,6 @@ class MainActivity :
           bottomMargin = margins.bottom + inset
         }
       }
-      bottomMenuView.bindGlassBackdrop(navigationHost)
       bottomMenuView.isModeMenuEnabled = hasMoviesEnabled()
       bottomMenuView.onModeSelected = { setMode(it) }
       viewMask.onClick { /* NOOP */ }
@@ -210,18 +209,9 @@ class MainActivity :
         }
 
         val target = when (item.itemId) {
-          R.id.menuProgress -> {
-            binding.bottomMenuView.focusTabHighlight(0)
-            getMenuProgressAction()
-          }
-          R.id.menuDiscover -> {
-            binding.bottomMenuView.focusTabHighlight(1)
-            getMenuDiscoverAction()
-          }
-          R.id.menuCollection -> {
-            binding.bottomMenuView.focusTabHighlight(2)
-            getMenuCollectionAction()
-          }
+          R.id.menuProgress -> getMenuProgressAction()
+          R.id.menuDiscover -> getMenuDiscoverAction()
+          R.id.menuCollection -> getMenuCollectionAction()
           else -> throw IllegalStateException("Invalid menu item.")
         }
 

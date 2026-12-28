@@ -1,35 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-  <item>
-    <shape android:shape="rectangle">
-      <gradient
-        android:angle="270"
-        android:centerColor="@color/liquidGlassDialogFill"
-        android:endColor="#F214171D"
-        android:startColor="#E8242833"
-        />
-      <corners android:radius="24dp" />
-    </shape>
-  </item>
-  <item>
-    <shape android:shape="rectangle">
-      <gradient
-        android:angle="270"
-        android:centerColor="#00FFFFFF"
-        android:centerY="0.35"
-        android:endColor="#00FFFFFF"
-        android:startColor="#26FFFFFF"
-        />
-      <corners android:radius="24dp" />
-    </shape>
-  </item>
-  <item>
-    <shape android:shape="rectangle">
-      <stroke
-        android:width="1dp"
-        android:color="@color/liquidGlassDialogStroke"
-        />
-      <corners android:radius="24dp" />
-    </shape>
-  </item>
-</layer-list>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+  <solid android:color="?attr/colorPrimary" />
+  <corners android:radius="8dp" />
+</shape>
